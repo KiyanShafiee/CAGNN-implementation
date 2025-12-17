@@ -1,0 +1,5 @@
+*.pt
+*.pkl
+*.pth
+
+data/processed/
