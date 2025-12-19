@@ -2,4 +2,4 @@
 *.pkl
 *.pth
 
-data/processed/
+data
