@@ -19,7 +19,7 @@ class Config:
         
         if city == 'SIN':
             self.EMBED_DIM = 128     # مقاله: 150 
-            self.LEARNING_RATE = 0.0001   # مقاله: 5e-5 (خیلی مهم!) 
+            self.LEARNING_RATE = 0.001   # مقاله: 5e-5 (خیلی مهم!) 
             self.GNN_LAYERS = 3        # مقاله: 2 [cite: 386]
             self.TRANS_LAYERS = 2       # مقاله: 2 [cite: 386]
             self.MUTUAL_BETA = 1.0      # مقاله: 1.0 
